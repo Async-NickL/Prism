@@ -1,0 +1,7 @@
+name: "Prism"
+category: "productivity"
+platforms:
+  - web
+short_description: "A modern, animated project management platform with sprint planning and Kanban boards."
+icon: ".StoreAssets/icon.png"
+screenshots: ".StoreAssets/Screens"
